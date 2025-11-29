@@ -5,7 +5,7 @@ const projects = [
   {
     title: "MedScan AI",
     description: "An AI-based web application for analyzing and summarizing medical documents.",
-    image: "/public/medscan.png",
+    image: "/medscan.png",
     tags: ["React", "Node.js", "Perplexity API","Tailwind CSS"],
     liveUrl: "https://frontend-med-scan-ai.vercel.app/",
     githubUrl: "https://github.com/Vikaskumar242004/MedScan-AI",
@@ -15,7 +15,7 @@ const projects = [
   {
     title: "Collaborative Interpreter",
     description: "A real-time multi-user coding platform with synced editors, live code execution, chat, and daily DSA practice across Java, C++, Python, and JS",
-    image: "/public/collab.png",
+    image: "/collab.png",
     tags: ["React", "Next.js", "Node.js","Socket.IO", "Judge0 API"],
     liveUrl: "https://v0-collaborative-coding-platform-alpha.vercel.app/",
     githubUrl: "https://github.com/Vikaskumar242004/Collaborative---coding---platform",
@@ -180,3 +180,4 @@ export const ProjectsSection = () => {
     </section>
   );
 };
+
